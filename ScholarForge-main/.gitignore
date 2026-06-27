@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+venv/git --version
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment variables — NEVER commit secrets
+backend/.env
+frontend/.env
+
+# Generated at runtime — don't commit user data
+backend/uploads/
+backend/faiss_indexes/
+
+# Node
+node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
